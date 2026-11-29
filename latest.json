@@ -1,10 +1,10 @@
 {
-  "version": "1.3.7",
-  "publishedAt": "2026-11-10T23:21:49.651Z",
-  "downloadUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.3.7/VideoWall.1.3.7.exe",
-  "zipUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.3.7/VideoWall.1.3.7-portable.zip",
-  "sha256": "833a8f5d77114c93f8637f4e8cf1ce2e8a473231e3ffa63b40eb1a0a51a2e62c",
-  "downloadSha256": "833a8f5d77114c93f8637f4e8cf1ce2e8a473231e3ffa63b40eb1a0a51a2e62c",
-  "zipSha256": "d9fbaf97e823d7bdb271073da1d15de05de922c7f191bddc7404977972c08095",
-  "notes": "VideoWall 1.3.7 fixes Famelack feed resolution against its current public dataset paths and keeps fallback support for legacy compressed paths."
+  "version": "1.4.0",
+  "publishedAt": "2026-11-29T03:40:35.150Z",
+  "downloadUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.4.0/VideoWall.1.4.0.exe",
+  "zipUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.4.0/VideoWall.1.4.0-portable.zip",
+  "sha256": "fdf3bf09f3831e329118fd25096535622f9fb3fcf92eb1720853d3ea256e9ea6",
+  "downloadSha256": "fdf3bf09f3831e329118fd25096535622f9fb3fcf92eb1720853d3ea256e9ea6",
+  "zipSha256": "c94cf95064381457757ccb280c1a47cb161e96739b913f63a2810aeaa00dd02c",
+  "notes": "VideoWall 1.4.0 introduces the redesigned launcher dashboard with saved-wall search, favorites, icons, recent walls, quick URL launch, and separate launcher/playback window sizing."
 }
