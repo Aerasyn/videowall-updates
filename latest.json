@@ -1,10 +1,10 @@
 {
-  "version": "1.4.1",
-  "publishedAt": "2026-12-13T04:19:01Z",
-  "downloadUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.4.1/VideoWall.1.4.1.exe",
-  "zipUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.4.1/VideoWall.1.4.1-portable.zip",
-  "sha256": "f815b9782f9b7ea62bd8f18dbc667ed5a72df34e823bf84d668d6a5a28c14029",
-  "downloadSha256": "f815b9782f9b7ea62bd8f18dbc667ed5a72df34e823bf84d668d6a5a28c14029",
-  "zipSha256": "ea70f3a926890a566416ae20ea0cf186ae5fee5198852116b7ffdfbe2314767f",
-  "notes": "VideoWall 1.4.1 refines the launcher and playback controls with a consistent icon-led UI, restores the unsaved-wall outline, and improves accessible labels for icon-only actions."
+  "version": "1.4.2",
+  "publishedAt": "2026-12-13T04:55:14Z",
+  "downloadUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.4.2/VideoWall.1.4.2.exe",
+  "zipUrl": "https://github.com/Aerasyn/videowall-updates/releases/download/v1.4.2/VideoWall.1.4.2-portable.zip",
+  "sha256": "ac0b605ffaad47b69eb7947edf6453510540adb3f2aae9f4d23a99da04c85125",
+  "downloadSha256": "ac0b605ffaad47b69eb7947edf6453510540adb3f2aae9f4d23a99da04c85125",
+  "zipSha256": "66e9ef582cebbd54f5bd449c41698c3af5d6edbf891552663361ae98c3a06e10",
+  "notes": "VideoWall 1.4.2 improves visibility of unsaved-wall status across the launcher, compact controls, and settings without outlining the video wall."
 }
